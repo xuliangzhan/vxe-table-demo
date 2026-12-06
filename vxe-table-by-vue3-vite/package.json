@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "vue": "^3.4.27",
-    "vxe-pc-ui": "~4.21.17",
+    "vxe-pc-ui": "~4.21.18",
     "vxe-table": "~4.24.10"
   },
   "devDependencies": {
