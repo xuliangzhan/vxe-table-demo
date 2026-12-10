@@ -13,7 +13,7 @@
   "dependencies": {
     "@vxe-ui/core": "~4.5.18",
     "vue": "^3.4.27",
-    "vxe-table": "~4.24.12"
+    "vxe-table": "~4.24.13"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^5.0.4",
