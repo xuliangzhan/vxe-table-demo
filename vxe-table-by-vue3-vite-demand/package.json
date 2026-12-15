@@ -12,8 +12,8 @@
   },
   "dependencies": {
     "vue": "^3.5.13",
-    "vxe-pc-ui": "~4.21.28",
-    "vxe-table": "~4.24.16"
+    "vxe-pc-ui": "~4.21.29",
+    "vxe-table": "~4.24.17"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^5.0.4",
